@@ -229,13 +229,9 @@ export function BottomBar({
       </div>
       <div className="bottombar-credit">
         <span className="bbc-game">Steel Rift</span>
-        <span className="bbc-sep">·</span>
         <span>Rules &amp; IP <a href="https://www.steelrift.com" target="_blank" rel="noreferrer">Death Ray Designs</a></span>
-        <span className="bbc-sep">·</span>
         <span>Original by <a href="https://github.com/unstoppablecarl" target="_blank" rel="noreferrer">Unstoppable Carl</a></span>
-        <span className="bbc-sep">·</span>
         <a href="https://github.com/Type37/Steel-Rift-Hangar-WL" target="_blank" rel="noreferrer">Source on GitHub</a>
-        <span className="bbc-sep">·</span>
         <a href="https://bsky.app/profile/warlore.bsky.social" target="_blank" rel="noreferrer">Questions? Comments? Contact me here.</a>
         <span className="bbc-builder">Builder by <a href="https://linktr.ee/warlore" target="_blank" rel="noreferrer" className="warlore-mark">WarLore</a></span>
       </div>
@@ -327,7 +323,7 @@ export function MechCard({ mech, index, active, onSelect, assignedTo, qualifying
           color: active ? 'rgba(236,236,234,0.65)' : 'var(--mute)',
           letterSpacing: '0.06em', marginTop: 2,
         }}>
-          {wc.abbr} · {stats.weaponsSlots + stats.upgradesSlots}/{wc.slots} slots
+          {wc.abbr}, {stats.weaponsSlots + stats.upgradesSlots}/{wc.slots} slots
           {stats.overTons && (
             <span style={{
               marginLeft: 6, color: active ? '#ffd98a' : 'var(--rust)', fontWeight: 700,

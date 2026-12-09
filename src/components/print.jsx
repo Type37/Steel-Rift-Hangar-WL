@@ -382,13 +382,13 @@ export function PrintView({
                 className={cardSize === 'poker' ? 'is-active' : ''}
                 onClick={() => setCardSize('poker')}
               >
-                Poker · 9/pg
+                Poker, 9/pg
               </button>
               <button
                 className={cardSize === 'tarot' ? 'is-active' : ''}
                 onClick={() => setCardSize('tarot')}
               >
-                Tarot · 4/pg
+                Tarot, 4/pg
               </button>
             </div>
             <button className="add-btn" onClick={() => window.print()}>
@@ -479,8 +479,8 @@ function SummaryPage({
           <div className="summary-eyebrow">FORCE ROSTER</div>
           <div className="summary-name">{forceName || 'Unnamed Force'}</div>
           <div className="summary-meta">
-            {mission}{useCustom ? '' : ' Mission'} · {totalTons} / {cap}t · {mechCount} HE-V{mechCount === 1 ? '' : 's'} · {supportCount} support
-            {faction ? ` · ${faction}` : ''}
+            {mission}{useCustom ? '' : ' Mission'}, {totalTons} / {cap}t, {mechCount} HE-V{mechCount === 1 ? '' : 's'}, {supportCount} support
+            {faction ? `, ${faction}` : ''}
           </div>
         </div>
       </div>
@@ -497,7 +497,7 @@ function SummaryPage({
               return (
                 <div key={name} className="summary-def summary-support">
                   <span className="summary-def-name">{nickname || asset.name}</span>
-                  <span className="summary-def-src">{asset.kind} · {asset.cost}t</span>
+                  <span className="summary-def-src">{asset.kind}, {asset.cost}t</span>
                   {asset.fullDesc && <div className="summary-def-text">{asset.fullDesc}</div>}
                   <div className="summary-limited-note">
                     Limited ({lim}), usable once per turn{perks.includes('Orbital Stockpiles') ? ' (Orbital Stockpiles)' : ''}
@@ -664,7 +664,7 @@ function HEVCard({ mech, index, part = 'full', items = [], mechTeams = [], teamS
       </header>
 
       {!isCont && mechTeams.length > 0 && (
-        <div className="card-team-badge">{mechTeams.join(' · ')}</div>
+        <div className="card-team-badge">{mechTeams.join(', ')}</div>
       )}
 
       {!isCont && (
@@ -946,7 +946,7 @@ function UnitSubCard({ parent, parentName, sub, count, flavor, part = 'full', tr
           {/* Class + stats row — same structure as the HE-V card so the stats
               table doesn't stretch to fill the whole card. */}
           <div className="card-row card-row-id">
-            <div className="card-class-band">{flavorLabel} · {parentName}</div>
+            <div className="card-class-band">{flavorLabel}, {parentName}</div>
             <table className="card-stats-table">
               <thead>
                 <tr><th>SPD</th><th>Def</th></tr>
@@ -981,7 +981,7 @@ function UnitSubCard({ parent, parentName, sub, count, flavor, part = 'full', tr
           {(armVal > 0 || strVal > 0) && count > 1 && (
             <>
               <div className="card-section-heading">
-                MODELS{armVal > 0 ? ' · A' : ''}{strVal > 0 ? ' · S' : ''}
+                MODELS{armVal > 0 ? ', A' : ''}{strVal > 0 ? ', S' : ''}
               </div>
               <div className="card-model-grid">
                 {Array.from({ length: count }).map((_, i) => (

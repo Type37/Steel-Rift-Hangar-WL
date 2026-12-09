@@ -690,7 +690,7 @@ function AssignmentStrip({
             }}
           >
             {/* Qualification badge: green ✓ if this HE-V matches a req row,
-                neutral · otherwise. Worn on the chip so you can scan a row
+                an empty circle otherwise. Worn on the chip so you can scan a row
                 of assigned units and see at a glance which ones count. */}
             {isHev && (
               <span
@@ -704,7 +704,7 @@ function AssignmentStrip({
                   flexShrink: 0,
                 }}
               >
-                {qualified ? '✓' : '·'}
+                {qualified ? '✓' : ''}
               </span>
             )}
             {u.label}
@@ -877,7 +877,7 @@ export function SupportDetailView({ assetName, customName, loadout, onSetLoadout
       <div className="stencil" style={{
         fontSize: 11, color: 'var(--rust)', letterSpacing: '0.22em', marginBottom: 4,
       }}>
-        {a.kind.toUpperCase()} · {a.cost}t
+        {a.kind.toUpperCase()}, {a.cost}t
       </div>
 
       {!(a.subunits && a.subunits.length > 0) && a.summary && (
@@ -1068,7 +1068,7 @@ function GarrisonRef({ traitStr, garrisonLoadout, garrisonCount = 1, onSetGarris
     }}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: 6 }}>
         <span className="label" style={{ fontSize: 10 }}>
-          GARRISON · {label.toUpperCase()}
+          GARRISON, {label.toUpperCase()}
           {ulMatch && ' — purchase separately as a Support Asset'}
         </span>
         {onSetGarrisonLoadout && (
@@ -1092,7 +1092,7 @@ function GarrisonRef({ traitStr, garrisonLoadout, garrisonCount = 1, onSetGarris
               <div style={{ display: 'flex', alignItems: 'baseline', gap: 8, flexWrap: 'wrap', marginBottom: 2 }}>
                 <span style={{ fontWeight: 600, fontSize: 12.5 }}>{sq.name}{infMatch ? ' Infantry Squad' : ''}</span>
                 <span style={{ color: 'var(--mute)', fontSize: 10.5 }}>
-                  SPD {sq.spd} · ARM {sq.arm} · STR {sq.str}
+                  SPD {sq.spd}, ARM {sq.arm}, STR {sq.str}
                 </span>
                 <SubunitWeaponList weapons={sq.weapons} size={11} />
               </div>

@@ -1096,8 +1096,10 @@ button:not(:disabled):active {
 }
 
 /* ── Site footer credit bar (uniformity with the Pacific Command builder) ── */
+/* Credits are set apart by space, not by separator dots (Jet, 9 December 2026:
+   no middots anywhere). */
 .bottombar-credit {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 6px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px;
   padding: 7px 2px 1px; margin-top: 4px;
   border-top: 1px solid var(--rule);
   font-family: var(--font-mono); font-size: 10.5px; color: var(--mute);
@@ -1105,7 +1107,6 @@ button:not(:disabled):active {
 .bottombar-credit a { color: var(--ink-2); text-decoration: none; }
 .bottombar-credit a:hover { color: var(--rust); text-decoration: underline; }
 .bbc-game { font-family: var(--font-stencil); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); }
-.bbc-sep { color: var(--rule-strong); }
 .bbc-linkbtn { background: none; border: none; padding: 0; cursor: pointer; font: inherit; color: var(--ink-2); }
 .bbc-linkbtn:hover { color: var(--rust); text-decoration: underline; }
 .bbc-builder { margin-left: auto; }

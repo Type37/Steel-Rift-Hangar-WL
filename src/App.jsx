@@ -644,7 +644,7 @@ export default function App() {
                     {supportNicknames[selectedSupportName] || a.name}
                   </div>
                   <div className="mono" style={{ fontSize: 10, opacity: 0.65, marginTop: 2, letterSpacing: '0.16em' }}>
-                    SUPPORT ASSET · {a.kind.toUpperCase()}
+                    SUPPORT ASSET, {a.kind.toUpperCase()}
                   </div>
                 </div>
                 <button onClick={() => setSelectedSupportName(null)} className="add-btn" style={{
@@ -957,7 +957,7 @@ function TeamSummaryCard({ teamName, mechs = [], assignments = [], onClick, onRe
                       flexShrink: 0,
                     }}
                   >
-                    {qualified ? '✓' : '·'}
+                    {qualified ? '✓' : ''}
                   </span>
                 )}
                 {label}
